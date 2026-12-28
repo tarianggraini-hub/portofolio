@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio - Tari Anggraini</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:linear-gradient(135deg,#ff8fc7,#b56cf0 50%,#5b2bb5) fixed;color:#fff;font:15px/1.65 Outfit,"Segoe UI",sans-serif}
+.wrap{max-width:1040px;margin:auto;padding:0 18px}
+.kaca{background:rgba(45,12,84,.62);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:26px}
+nav{position:sticky;top:10px;z-index:5;display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:12px;padding:12px 22px;background:rgba(45,12,84,.94);border-radius:99px}
+nav b{margin-right:auto}
+a{color:#fff;text-decoration:none}
+nav a:hover{color:#ff9fd0}
+.btn{display:inline-block;background:linear-gradient(90deg,#ff4fa3,#8b3dff);padding:9px 22px;border-radius:99px;font-weight:600}
+.btn.garis{background:none;border:1px solid #fff}
+.btn:hover{filter:brightness(1.15)}
+.hero{display:grid;grid-template-columns:1.7fr 1fr;gap:18px;margin-top:20px}
+.status{display:inline-block;border:1px solid #ff9fd0;border-radius:99px;padding:3px 14px;font-size:13px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.12;font-weight:800;margin:20px 0 14px}
+h1 span{color:#ffb3da}
+h2{font-size:23px;margin-bottom:12px}
+.hero .btn{margin:22px 8px 0 0}
+.profil{text-align:center}
+.foto{position:relative;display:grid;place-items:center;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#ff77b9,#7c3aed);margin-bottom:12px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.angka{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.angka div{border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:8px;font-size:12px}
+.angka b{display:block;font-size:20px}
+section{margin-top:40px}
+.tiga{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tiga article{padding:16px}
+.dua{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.dua article{padding:16px}
+.tag{display:flex;flex-wrap:wrap;gap:9px}
+.tag span{border:1px solid rgba(255,255,255,.3);border-radius:10px;padding:6px 13px}
+.jejak{list-style:none;border-left:2px solid #ff9fd0}
+.jejak li{padding:0 0 16px 18px}
+small{display:block;color:#ffb3da}
+.kontak{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:30px}
+.kontak div{margin-right:auto}
+@media(max-width:760px){.hero,.tiga,.dua{grid-template-columns:1fr}nav{border-radius:20px}html{scroll-padding-top:130px}}
+.profil .foto{aspect-ratio:3/4}
+.profil .foto img{object-position:center top}
+</style>
+</head>
+<body>
+<div class="wrap" style="position:sticky;top:0;z-index:5;height:0"></div>
+<div class="wrap">
+<nav><b>Tari Anggraini</b><a href="#proyek">Proyek</a><a href="#keahlian">Keahlian</a><a href="#pendidikan">Pendidikan</a><a class="btn" href="#kontak">Hubungi saya</a></nav>
+
+<header class="hero">
+  <div class="kaca">
+    <span class="status">Terbuka untuk proyek dan magang</span>
+    <h1>Halo, Saya <span>Tari Anggraini</span></h1>
+    <p>Halo, saya lahir di Amansari, 12 Desember 2005 dan saat ini saya menempuh kuliah di Universitas Muhammadiyah Sumatera Utara dengan jurusan Ilmu Komputer dan Teknologi Informasi, Program Studi Sistem Informasi. Saya senang belajar membuat website dan aplikasi.</p>
+    <a class="btn" href="#proyek">Lihat karya</a><a class="btn garis" href="#kontak">Kontak langsung</a>
+  </div>
+  <div class="kaca profil">
+    <div class="foto">foto.jpg<img src="tari.png" alt="Foto pribadi" onerror="this.remove()"></div>
+    <h3>Tari Anggraini</h3><p>Web Developer Pemula</p>
+  </div>
+</header>
+
+<section id="proyek">
+  <h2>Proyek pilihan</h2>
+  <div class="dua">
+    <article class="kaca"><div class="foto">proyek1.jpg<img src="dbmotor_tari.png" alt="Proyek 1" onerror="this.remove()"></div><h3>Penjualan Sparepart Motor</h3><p>Katalog Sparepart dan pencatatan penjualan Bengkel Motor.</p></article>
+    <article class="kaca"><div class="foto">proyek2.jpg<img src="Tokobuku_tari.png" alt="Proyek 2" onerror="this.remove()"></div><h3>Toko Buku Online</h3><p>Katalog produk penjualan dengan keranjang belanja sederhana.</p></article>
+  </div>
+</section>
+
+<section>
+  <div class="kaca" id="keahlian">
+    <h2>Keahlian dan teknologi</h2>
+    <div class="tag"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>VS Code</span><span>Canva</span><span>Microsoft Office</span></div>
+  </div>
+</section>
+
+<section class="kaca" id="pendidikan">
+  <h2>Riwayat pendidikan</h2>
+  <ul class="jejak">
+    <li><small>2024 - sekarang</small><b>Universitas Muhammadiyah Sumatera Utara</b><br>Program Studi Sistem Informasi</li>
+    <li><small>2021 - 2024</small><b>SMA Negeri 1 Dolok Batu Nanggar</b><br>Jurusan</li>
+    <li><small>2018 - 2021</small><b>SMP Negeri 1 Dolok Batu Nanggar</b></li>
+    <li><small>2012 - 2018</small><b>SD Negeri 091590 Dolok Batu Nanggar</b></li>
+  </ul>
+</section>
+
+<section class="kaca kontak" id="kontak">
+  <div><h2>Mari berkolaborasi</h2><p>Hubungi saya untuk berdiskusi.</p></div>
+  <a class="btn" href="mailto:tarianggrainimanis@gmail.com">Kirim email</a>
+  <a class="btn garis" href="https://wa.me/6282286513209">WhatsApp</a>
+</section>
+</div>
+</body>
+</html>
